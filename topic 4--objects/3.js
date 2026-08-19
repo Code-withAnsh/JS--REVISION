@@ -17,4 +17,4 @@ console.log(obj2.x);
 // b = 50;
 // console.log(a); // 10 (a untouched — primitives copy by VALUE)
 // console.log(b); // 50 
-//vakue alag alag rhegi
+//value alag alag rhegi kya haal hai

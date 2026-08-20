@@ -5,8 +5,6 @@ function heavy() {
   };
 }
 const fn = heavy();//iss case me gc na hoga pura theory janne ke liye niche padhe
-
-
 // Garbage Collection — Basics
 // Simple idea: Tumhara computer ke paas limited RAM (memory) hai. Jab bhi tum variable, object, array banate ho, woh memory mein jagah leta hai. Agar sab kuch hamesha memory mein pada rahe, toh ek din memory full ho jaayegi aur program crash ho jaayega.
 // Isliye JavaScript engine ke andar ek automatic cleaner hota hai jise Garbage Collector (GC) kehte hain. Iska kaam simple hai:
